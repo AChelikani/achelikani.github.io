@@ -75,7 +75,7 @@ h2 {
 }
 
 .card .icon { width: 28.8px; padding-top: 2px; }
-.card .icon img { display: block; width: 20.8px; height: 20px; }
+.card .icon img { display: block; width: 21px; height: 21px; margin: -0.6px 0 0 -0.2px; }
 .card p { width: 100%; margin: 0 0 0 8px; white-space: pre-wrap; }
 .card a { text-decoration: underline 1px var(--underline); text-underline-offset: 3px; }
 
